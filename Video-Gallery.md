@@ -14,6 +14,12 @@ OdometryEstimationCPU + SubMappingPassthrough + GlobalMappingPoseGraph + FlatEar
 
 [![vim3](https://img.youtube.com/vi/xZBKLNsRYUU/0.jpg)](https://www.youtube.com/watch?v=xZBKLNsRYUU)
 
+## On a Jetson Orin Nano
+
+OdometryEstimationGPU + SubMapping (GPU) + GlobalMapping (GPU)
+
+[![orinnano](https://img.youtube.com/vi/NqSh74Riy0Q/0.jpg)](https://www.youtube.com/watch?v=NqSh74Riy0Q)
+
 ## Interactive Map Correction (Manual Loop Closure)
 
 Map correction with offline_viewer.
