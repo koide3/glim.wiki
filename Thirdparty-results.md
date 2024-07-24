@@ -6,6 +6,6 @@ Feel free to add screenshots and/or videos here to share your results! It is als
 
 [![vim3](https://img.youtube.com/vi/xZBKLNsRYUU/0.jpg)](https://www.youtube.com/watch?v=xZBKLNsRYUU)
 
-- Name: k.koide
+- Name: k.koide (AIST)
 - Sensor: Livox MID360
 - Comment: Running on Khadas VIM3
