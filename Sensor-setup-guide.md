@@ -2,13 +2,13 @@
 
 ## Recommended sensors
 
-### Livox MID360
+### Livox MID360 (for most use cases)
 
 - Equipped with IMU.
 - A very wide field of view that ensures robust estimation.
 - Applicable to both indoor and outdoor scenarios.
 
-### Microsoft Azure Kinect (Orbbec Femto Bolt)
+### Microsoft Azure Kinect, Orbbec Femto Bolt (for indoor mapping)
 
 - Equipped with IMU.
 - High quality point cloud measurements.
