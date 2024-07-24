@@ -16,6 +16,8 @@
 
 ## Setup guide
 
+See also [Important parameters](https://koide3.github.io/glim/parameters.html) and [FAQ](https://koide3.github.io/glim/faq.html).
+
 ### All sensors
 
 - Recommended point cloud FPS: 10 ~ 20 FPS
@@ -31,3 +33,7 @@
 
 - Reduce point cloud FPS and resolution (`fps=15` and `depth_mode=WFOV_2X2BINNED`) to reduce the bandwidth pressure.
 - Set `sensors/global_shutter_lidar=true` to disable motion distortion correction.
+
+### Velodyne VLP16
+
+- Set `preprocess.json: preprocess/k_correspondences=20`.
