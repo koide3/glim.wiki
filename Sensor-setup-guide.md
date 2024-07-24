@@ -18,9 +18,10 @@
 
 ### All sensors
 
+- Recommended point cloud FPS: 10 ~ 20 FPS
+- Recommended IMU FPS: > 100 and `points_fps` * 10 FPS
 - Change `config_ros.json: glim_ros/(imu|points)_topic` (`image_topic` is not necessary).
 - Change `config_sensors.json: sensors/T_lidar_imu`
-
 
 ### Livox MID360
 
