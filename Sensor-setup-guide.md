@@ -16,6 +16,12 @@
 
 ## Setup guide
 
+### All sensors
+
+- Change `config_ros.json: glim_ros/(imu|points)_topic` (`image_topic` is not necessary).
+- Change `config_sensors.json: sensors/T_lidar_imu`
+
+
 ### Livox MID360
 
 - Change `glim_ros/acc_scale` to `9.80665` (Livox drivers uses [g] instead of [m/s^2]).
