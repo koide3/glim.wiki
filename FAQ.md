@@ -25,8 +25,9 @@ See also [Dockerfile](https://github.com/koide3/gtsam_points/blob/81859820272fdf
 
 This error indicates that the shared library of the module is not visible to the current environment.
 
-1. Reload ROS-related paths : ```source ros2_ws/install/setup.bash```.
-2. `echo $LD_LIBRARY_PATH` and see if the library paths of related packages are contained (e.g., `/home/user/ros2_ws/install/glim/lib`). If not, re-install ROS and all packages from scratch.
+1. Run `sudo ldconfig`
+2. Reload ROS-related paths : ```source ros2_ws/install/setup.bash```.
+3. `echo $LD_LIBRARY_PATH` and see if the library paths of related packages are contained (e.g., `/home/user/ros2_ws/install/glim/lib`). If not, re-install ROS and all packages from scratch.
 
 
 ## Estimation issues
