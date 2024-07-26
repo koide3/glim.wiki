@@ -16,7 +16,7 @@
 
 ## Setup guide
 
-See also [Important parameters](https://koide3.github.io/glim/parameters.html) and [FAQ](https://koide3.github.io/glim/faq.html).
+See also [Important parameters](https://koide3.github.io/glim/parameters.html).
 
 ### All sensors
 
