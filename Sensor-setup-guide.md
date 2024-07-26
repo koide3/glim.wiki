@@ -12,7 +12,7 @@
 
 - Equipped with IMU.
 - High quality point cloud measurements.
-- Best for mapping of narrow indoor scenes (Note: Cannot be used in outdoor scenes).
+- Best for mapping in narrow indoor scenes (Note: Cannot be used in outdoor scenes).
 
 ## Setup guide
 
