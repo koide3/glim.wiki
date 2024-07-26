@@ -1,9 +1,16 @@
 ## Installation errors
 
-###  CMake 3.22 or higher is required.
+### Ubuntu 20.04
 
-Install cmake 3.22 or later by following: https://apt.kitware.com/
+####  CMake 3.22 or higher is required.
 
+Install cmake 3.22 or later by following: https://apt.kitware.com/  
+See also [Dockerfile](https://github.com/koide3/gtsam_points/blob/81859820272fdf2a9904ddd45e25b98687c3b9e8/docker/ubuntu/Dockerfile.focal.cuda#L14)
+
+#### Eigen-related errors
+
+Use Eigen with commit ID = `1fd5ce1` that is compatible with both CUDA and system Eigen.  
+See also [Dockerfile](https://github.com/koide3/gtsam_points/blob/81859820272fdf2a9904ddd45e25b98687c3b9e8/docker/ubuntu/Dockerfile.focal.cuda#L14)
 
 ## Run-time errors
 
