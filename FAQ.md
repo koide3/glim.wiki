@@ -29,6 +29,10 @@ This error indicates that the shared library of the module is not visible to the
 2. Reload ROS-related paths : ```source ros2_ws/install/setup.bash```.
 3. `echo $LD_LIBRARY_PATH` and see if the library paths of related packages are contained (e.g., `/home/user/ros2_ws/install/glim/lib`). If not, re-install ROS and all packages from scratch.
 
+### [offline_viewer] Map open dialog does not appear
+
+Install dialog manager (`sudo apt install zenity` or `sudo apt install kdialog`).  
+See [this issue](https://github.com/koide3/glim/issues/36#issuecomment-2244348365)
 
 ## Estimation issues
 
