@@ -62,6 +62,6 @@ Note: You can manually provide an initial gravity-aligned sensor pose by specify
 
 ### How to disable the viewer
 
-Remove `libstandard_viewer.so` in `config_ros.json`.
+Remove `libstandard_viewer.so` in `config_ros.json`. Then, GLIM will launch without GUI.
 
 
