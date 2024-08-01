@@ -58,5 +58,10 @@ Because the initial upward direction (gravity direction) of the map frame is est
 
 Note: You can manually provide an initial gravity-aligned sensor pose by specifying ```odometry_estimation/init_T_world_imu``` in ```config_odometry_*.json``` to skip the initial state estimation.
 
+## Other issues
+
+### How to disable the viewer
+
+Remove `libstandard_viewer.so` in `config_ros.json`.
 
 
