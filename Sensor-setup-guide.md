@@ -40,4 +40,4 @@ See also [Important parameters](https://koide3.github.io/glim/parameters.html).
 
 ## Step-by-Step Tutorial with MID360
 
-- (In Japanese) https://zenn.dev/koide3/articles/144e97133234e2
+- (In Japanese) 【チュートリアル】GLIM + Livox MID360 + Jetson Orin Nano でLiDAR-IMU SLAM: https://zenn.dev/koide3/articles/144e97133234e2
