@@ -37,3 +37,7 @@ See also [Important parameters](https://koide3.github.io/glim/parameters.html).
 ### Velodyne VLP16
 
 - Set `preprocess.json: preprocess/k_correspondences=20`.
+
+## Step-by-Step Tutorial with MID360
+
+- (In Japanese) https://zenn.dev/koide3/articles/144e97133234e2
