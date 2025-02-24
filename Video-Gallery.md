@@ -38,3 +38,8 @@ Showing robustness to severe point cloud degeneration.
 
 [![flatwall](https://img.youtube.com/vi/uEy7GI7mhlw/0.jpg)](https://www.youtube.com/watch?v=uEy7GI7mhlw)
 
+## Merging Multiple Mapping Sessions
+
+[![flatwall](https://img.youtube.com/vi/Ny5YAii68M0/0.jpg)](https://youtu.be/Ny5YAii68M0)
+
+
